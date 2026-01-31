@@ -1,0 +1,2 @@
+# servidor
+all the mons
